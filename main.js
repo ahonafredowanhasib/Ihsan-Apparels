@@ -240,7 +240,7 @@ document.addEventListener('DOMContentLoaded', () => {
     );
 
     document.getElementById('confOrderId').textContent = orderId;
-    document.getElementById('waOrderLink').href = `https://wa.me/01966505071?text=${waMsg}`;
+    document.getElementById('waOrderLink').href = `https://wa.me/8801966505071?text=${waMsg}`;
 
     // Toggle Views
     checkoutForm.style.display = 'none';
